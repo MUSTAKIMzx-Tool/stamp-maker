@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mustakimzx-tool.github.io/stamp-maker/sitemap.xml
